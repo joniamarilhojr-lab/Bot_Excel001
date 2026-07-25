@@ -16,7 +16,7 @@ def ler_notas_e_criar_planilha(arquivo_notas, arquivo_saida='planilha_dados.xlsx
         for linha in linhas:
             linha = linha.strip()
             if ':' in linha:
-                # Separa chave e valor
+               
                 chave, valor = linha.split(':', 1)
                 chave = chave.strip()
                 valor = valor.strip()
